@@ -1,4 +1,4 @@
-// Fungsi untuk memeriksa apakah input sudah benar sebelum disimpan ke Firebase
+// Fungsi untuk memeriksa apakah input sudah benar sebelum disimpan ke Firebasenya
 export function validasiInput(nim, nama, matkul, nilai) {
   // 🔹 Cek kalau ada kolom yang kosong
   if (!nim || !nama || !matkul || !nilai) {

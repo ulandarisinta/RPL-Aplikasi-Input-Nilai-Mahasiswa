@@ -30,6 +30,6 @@ export function resetForm() {
   // Ambil form dari halaman input nilai
   const form = document.getElementById("nilaiForm");
 
-  // Jika form ditemukan, kosongkan semua isinya
+  // Jika form berhasil ditemukan, kosongkan semua isinya
   if (form) form.reset();
 }

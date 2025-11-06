@@ -8,7 +8,7 @@ import { getFirestore } from "https://www.gstatic.com/firebasejs/10.13.1/firebas
 import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-analytics.js";
 
 // ===============================
-// 🔹 Data konfigurasi Firebase (dari akun kamu sendiri)
+// 🔹 Data konfigurasi Firebase (dari akun sendiri)
 // ===============================
 const firebaseConfig = {
   apiKey: "AIzaSyCsqhVTRAWwTJkut0VRtLqHpHGoBGXCGLk",              // kunci API kamu

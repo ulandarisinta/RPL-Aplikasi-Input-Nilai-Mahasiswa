@@ -19,7 +19,7 @@ export async function simpanDataMahasiswa(nim, nama, matkul, nilai) {
     // Kalau valid → simpan data ke Firebase
     await createData(nim, nama, matkul, nilai);
     
-    // Beri pesan bahwa data berhasil disimpan
+    // Beri pesan jika data berhasil disimpan
     alert("✅ Data berhasil disimpan!");
 
     // Kosongkan form supaya siap untuk input berikutnya

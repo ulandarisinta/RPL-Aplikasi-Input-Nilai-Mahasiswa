@@ -1,7 +1,7 @@
 /* ===============================
    RESET DASAR UNTUK SEMUA ELEMEN
    =============================== */
-/* Supaya semua elemen mulai dari gaya yang sama */
+/* Supaya semua elemen memulai dari gaya yang sama */
 * {
   margin: 0;                 /* Hilangkan jarak luar (margin) default */
   padding: 0;                /* Hilangkan jarak dalam (padding) default */

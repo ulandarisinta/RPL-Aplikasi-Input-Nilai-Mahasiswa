@@ -17,7 +17,7 @@ export async function createData(nim, nama, matkul, nilai) {
     // Gunakan NIM sebagai ID dokumen, supaya data mahasiswa tidak ganda
     const docRef = doc(colRef, nim);
 
-    // Simpan data ke Firebase (jika NIM sudah ada, datanya diperbarui)
+    // Simpan data menuju Firebase (jika NIM sudah ada, datanya diperbarui)
     await setDoc(docRef, { nim, nama, matkul, nilai });
 
     // Tampilkan pesan di console kalau berhasil
