@@ -4,31 +4,33 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.1/fireba
 // Import fungsi untuk menggunakan layanan Firestore (database dari Firebase)
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore.js";
 
+// (Opsional) Jika kamu ingin memakai Analytics
+import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-analytics.js";
+
 // ===============================
-// 🔹 Data konfigurasi Firebase
+// 🔹 Data konfigurasi Firebase (dari akun kamu sendiri)
 // ===============================
-// Bagian ini berisi "kunci penghubung" antara project web kita dan project Firebase di akun Google.
-// Semua informasi di bawah otomatis dibuat saat kita buat project di Firebase Console.
 const firebaseConfig = {
-  apiKey: "AIzaSyBy_iuzlILiHDpVCyLzLjS_osum6O3xYfU",              // kunci API untuk izin akses project
-  authDomain: "input-nilai-mahasiswa-83912.firebaseapp.com",      // alamat autentikasi project
-  projectId: "input-nilai-mahasiswa-83912",                       // ID unik project Firebase
-  storageBucket: "input-nilai-mahasiswa-83912.firebasestorage.app", // tempat menyimpan file (jika ada)
-  messagingSenderId: "648628080019",                              // ID untuk fitur pesan (jarang dipakai di web sederhana)
-  appId: "1:648628080019:web:dcd17feb74667af1f8ac66",             // ID unik aplikasi web
-  measurementId: "G-8MJV6W6D4Z"                                   // ID untuk pelacakan analitik
+  apiKey: "AIzaSyCsqhVTRAWwTJkut0VRtLqHpHGoBGXCGLk",              // kunci API kamu
+  authDomain: "input-nilai-mahasiswa-233eb.firebaseapp.com",      // domain autentikasi project
+  projectId: "input-nilai-mahasiswa-233eb",                       // ID unik project
+  storageBucket: "input-nilai-mahasiswa-233eb.firebasestorage.app", // bucket penyimpanan
+  messagingSenderId: "762156429405",                              // ID pesan
+  appId: "1:762156429405:web:588c7bb135c6de61511db4",             // ID aplikasi web
+  measurementId: "G-V0930CG8TT"                                   // ID analytics (opsional)
 };
 
 // ===============================
 // 🔹 Mengaktifkan koneksi aplikasi ke Firebase
 // ===============================
-// Perintah ini untuk menghubungkan website kita ke project Firebase menggunakan konfigurasi di atas.
 const app = initializeApp(firebaseConfig);
+
+// (Opsional) Jika kamu ingin mengaktifkan analytics
+const analytics = getAnalytics(app);
 
 // ===============================
 // 🔹 Mengaktifkan akses ke database Firestore
 // ===============================
-// "db" ini ibarat pintu utama untuk berkomunikasi dengan database di Firebase.
 const db = getFirestore(app);
 
 // Ekspor "db" supaya bisa dipakai di file lain (misalnya dataService.js)
